@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Reset base font */
+* {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}

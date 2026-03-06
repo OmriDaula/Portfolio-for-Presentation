@@ -1,0 +1,48 @@
+CREATE TABLE IF NOT EXISTS tasks (
+            id TEXT PRIMARY KEY,
+            title TEXT NOT NULL,
+            description TEXT,
+            status TEXT DEFAULT 'PENDING',
+            priority TEXT DEFAULT 'MEDIUM',
+            createdAt TEXT NOT NULL
+        )
+    
+Server is running smoothly on http://localhost:5001
+SELECT * FROM tasks ORDER BY createdAt DESC
+SELECT * FROM tasks ORDER BY createdAt DESC
+SELECT * FROM tasks ORDER BY createdAt DESC
+SELECT * FROM tasks WHERE status = 'PENDING' ORDER BY createdAt DESC
+SELECT * FROM tasks ORDER BY createdAt DESC
+
+            INSERT INTO tasks (id, title, description, status, priority, createdAt)
+            VALUES ('9c9d395f-4410-4dd7-8e9a-87b53bb6'/*+4 bytes*/, 'lol', '', 'PENDING', 'MEDIUM', '2026-03-06T07:29:22.434Z')
+        
+SELECT * FROM tasks WHERE id = '9c9d395f-4410-4dd7-8e9a-87b53bb6'/*+4 bytes*/
+UPDATE tasks SET status = 'COMPLETED' WHERE id = '9c9d395f-4410-4dd7-8e9a-87b53bb6'/*+4 bytes*/
+SELECT * FROM tasks WHERE id = '9c9d395f-4410-4dd7-8e9a-87b53bb6'/*+4 bytes*/
+SELECT * FROM tasks WHERE id = '9c9d395f-4410-4dd7-8e9a-87b53bb6'/*+4 bytes*/
+DELETE FROM tasks WHERE id = '9c9d395f-4410-4dd7-8e9a-87b53bb6'/*+4 bytes*/
+
+            INSERT INTO tasks (id, title, description, status, priority, createdAt)
+            VALUES ('8e0d3489-7e83-4d92-be9e-e571dc15'/*+4 bytes*/, 'to finish the project', '', 'PENDING', 'MEDIUM', '2026-03-06T07:34:37.336Z')
+        
+SELECT * FROM tasks WHERE id = '8e0d3489-7e83-4d92-be9e-e571dc15'/*+4 bytes*/
+UPDATE tasks SET status = 'COMPLETED' WHERE id = '8e0d3489-7e83-4d92-be9e-e571dc15'/*+4 bytes*/
+SELECT * FROM tasks WHERE id = '8e0d3489-7e83-4d92-be9e-e571dc15'/*+4 bytes*/
+SELECT * FROM tasks WHERE status = 'PENDING' ORDER BY createdAt DESC
+SELECT * FROM tasks ORDER BY createdAt DESC
+SELECT * FROM tasks WHERE id = '8e0d3489-7e83-4d92-be9e-e571dc15'/*+4 bytes*/
+UPDATE tasks SET status = 'PENDING' WHERE id = '8e0d3489-7e83-4d92-be9e-e571dc15'/*+4 bytes*/
+SELECT * FROM tasks WHERE id = '8e0d3489-7e83-4d92-be9e-e571dc15'/*+4 bytes*/
+SELECT * FROM tasks WHERE status = 'COMPLETED' ORDER BY createdAt DESC
+SELECT * FROM tasks WHERE status = 'PENDING' ORDER BY createdAt DESC
+SELECT * FROM tasks ORDER BY createdAt DESC
+SELECT * FROM tasks ORDER BY createdAt DESC
+SELECT * FROM tasks ORDER BY createdAt DESC
+SELECT * FROM tasks WHERE status = 'PENDING' ORDER BY createdAt DESC
+SELECT * FROM tasks ORDER BY createdAt DESC
+SELECT * FROM tasks ORDER BY createdAt DESC
+SELECT * FROM tasks ORDER BY createdAt DESC
+SELECT * FROM tasks ORDER BY createdAt DESC
+SELECT * FROM tasks ORDER BY createdAt DESC
+SELECT * FROM tasks ORDER BY createdAt DESC
